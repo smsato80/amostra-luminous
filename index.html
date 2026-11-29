@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luminous（ルミナス）| 袋井市豊沢のまつ毛・まゆ毛・脱毛専門サロン</title>
+<meta name="description" content="静岡県袋井市豊沢の目元専門サロンLuminous（ルミナス）。まつ毛、まゆ毛、脱毛、シミケア。朝7時から開いている完全予約制のサロン。ご予約は公式LINEから。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+/* Sistema: escala tipográfica 16px × 1.25 */
+--paper: oklch(0.972 0.01 105);
+--paper-soft: oklch(0.935 0.016 110);
+--ink: oklch(0.29 0.02 130);
+--ink-soft: oklch(0.47 0.02 130);
+--sage: oklch(0.44 0.055 150);
+--sage-d: oklch(0.335 0.045 150);
+--gold: oklch(0.63 0.085 75);
+--line-green: oklch(0.45 0.13 150);
+--fs-base: 16px;
+--fs-s: calc(var(--fs-base) * 0.8);
+--fs-m: var(--fs-base);
+--fs-l: calc(var(--fs-base) * 1.25);
+--fs-xl: calc(var(--fs-base) * 1.563);
+--fs-2xl:calc(var(--fs-base) * 1.953);
+--fs-3xl:calc(var(--fs-base) * 2.441);
+--fs-hero: clamp(2.3rem, 11.5vw, 3.9rem);
+--radius: 4px;
+--radius-pill: 999px;
+--pad-x: clamp(20px, 5.5vw, 40px);
+--font-display: "Shippori Mincho", serif;
+--font-body: "Zen Kaku Gothic New", sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--fs-m);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.hero{background:var(--sage-d);color:var(--paper)}
+.hero-photo{height:min(38vh,440px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 45%;animation:heroIn 1.1s ease-out both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.hero-body{padding:26px var(--pad-x) 36px;max-width:760px}
+.hero-place{font-size:var(--fs-s);letter-spacing:.14em;color:var(--paper-soft);border-left:3px solid var(--gold);padding-left:10px;margin-bottom:18px}
+.hero h1{font-family:var(--font-display);font-weight:800;font-size:var(--fs-hero);line-height:1.25;letter-spacing:.02em}
+.hero h1 .salon-name{display:block;font-size:.5em;font-weight:700;letter-spacing:.22em;margin-top:14px;color:oklch(0.87 0.03 110)}
+.hero-sub{margin-top:14px;font-size:var(--fs-m);color:oklch(0.92 0.012 110);max-width:34em}
+.hero-fact{margin-top:16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.hero-fact .stars{color:var(--gold);font-size:var(--fs-l);letter-spacing:.18em}
+.hero-fact .score{font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:800}
+.hero-fact .score-note{font-size:var(--fs-s);color:var(--paper-soft)}
+.hero-cta{margin-top:22px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 22px;border-radius:var(--radius-pill);font-weight:700;font-size:var(--fs-m);text-decoration:none;text-align:center;transition:transform.18s ease,background-color.18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn-line{background:var(--line-green);color:oklch(0.99 0 0)}
+.btn-tel{background:transparent;color:var(--paper);border:1.5px solid oklch(0.82 0.02 110)}
+.btn-tel small{font-weight:500;font-size:var(--fs-s)}
+.btn-tel-dark{background:transparent;color:var(--sage-d);border:1.5px solid var(--sage)}
+
+section{padding:64px var(--pad-x);max-width:860px;margin:0 auto}
+.sec-head{margin-bottom:30px}
+.sec-head h2{font-family:var(--font-display);font-weight:800;font-size:var(--fs-2xl);line-height:1.4;color:var(--sage-d)}
+.sec-head p{margin-top:10px;color:var(--ink-soft);max-width:36em}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery figure{overflow:hidden;border-radius:var(--radius)}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transition:transform.35s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery .wide{grid-column:1 / -1}
+.gallery .wide img{aspect-ratio:4/3}
+
+.care-list{border-top:1.5px solid var(--sage)}
+.care-item{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;padding:26px 2px;border-bottom:1px solid oklch(0.86 0.018 110)}
+.care-item .num{font-family:var(--font-display);font-size:var(--fs-xl);font-weight:800;color:var(--gold);line-height:1.3}
+.care-item h3{font-family:var(--font-display);font-size:var(--fs-l);font-weight:700;color:var(--sage-d);line-height:1.5}
+.care-item p{grid-column:2;color:var(--ink-soft);max-width:38em}
+.care-photo{margin-top:28px;overflow:hidden;border-radius:var(--radius)}
+.care-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform.35s ease}
+.care-photo:hover img{transform:scale(1.02)}
+
+.owner{background:var(--paper-soft);max-width:none}
+.owner-inner{max-width:860px;margin:0 auto}
+.owner-quote{font-family:var(--font-display);font-size:var(--fs-xl);font-weight:700;line-height:1.7;color:var(--sage-d)}
+.owner p{margin-top:16px;color:var(--ink-soft);max-width:38em}
+.owner .name{margin-top:18px;font-weight:700;color:var(--ink)}
+
+.info-list{display:grid;gap:0;border-top:1.5px solid var(--sage)}
+.info-row{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:16px 2px;border-bottom:1px solid oklch(0.86 0.018 110)}
+.info-row dt{font-weight:700;color:var(--sage-d)}
+.info-row dd{color:var(--ink)}
+.info-row a{text-decoration:none;font-weight:700;background-image:linear-gradient(currentColor,currentColor);background-size:0% 1.5px;background-repeat:no-repeat;background-position:left bottom;transition:background-size.25s ease}
+.info-row a:hover{background-size:100% 1.5px}
+
+.closing{max-width:none;padding:0;background:var(--paper)}
+.closing-photo{height:min(46vh,430px);overflow:hidden}
+.closing-photo img{width:100%;height:100%;object-fit:cover}
+.closing-body{padding:52px var(--pad-x) 60px;max-width:860px;margin:0 auto}
+.closing-body h2{font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:800;line-height:1.5;color:var(--sage-d)}
+.closing-body p{margin-top:14px;color:var(--ink-soft);max-width:36em}
+.closing-cta{margin-top:28px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+
+footer{padding:30px var(--pad-x) 40px;text-align:center;font-size:var(--fs-s);color:var(--ink-soft);line-height:2}
+footer .credit{border-top:1px solid oklch(0.86 0.018 110);padding-top:20px}
+
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<div class="hero-photo">
+<img src="fotos/lic-hero-eye.jpg" alt="まつ毛エクステを施術している手元（イメージ写真）" fetchpriority="high">
+</div>
+<div class="hero-body">
+<p class="hero-place">静岡県袋井市 豊沢・茶畑のそば</p>
+<h1>袋井の目元専門サロン<span class="salon-name">Luminous ルミナス</span></h1>
+<p class="hero-sub">まつ毛、まゆ毛、脱毛、シミケア。朝7時から開いている、完全予約制の静かなサロンです。</p>
+<div class="hero-fact">
+<span class="stars" aria-hidden="true">★★★★★</span>
+<span class="score">4.9</span>
+<span class="score-note">Googleの口コミ 100件</span>
+</div>
+<div class="hero-cta">
+<a class="btn btn-line" href="https://lin.ee/5Xcz7qp">公式LINEで予約・相談する</a>
+<a class="btn btn-tel" href="tel:07090375151">電話で問い合わせる <small>070-9037-5151</small></a>
+</div>
+</div>
+</header>
+
+<!-- GALERIA -->
+<section>
+<div class="sec-head">
+<h2>付け替える日まで、美しく</h2>
+<p>オーナーの増田有梨が大切にしている言葉です。仕上がりの日だけではなく、次に来る日まで続く美しさを考えて施術します。</p>
+</div>
+<div class="gallery">
+<figure><img src="fotos/lic-lash-close.jpg" alt="まつ毛とメイクのクローズアップ（イメージ写真）"></figure>
+<figure><img src="fotos/lic-brow.jpg" alt="まつ毛エクステの施術の様子（イメージ写真）"></figure>
+<figure><img src="fotos/lic-lash-renewal.jpg" alt="伏し目のまつ毛のクローズアップ（イメージ写真）"></figure>
+<figure><img src="fotos/lic-makeup-prep.jpg" alt="眉を整える様子（イメージ写真）"></figure>
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section>
+<div class="sec-head">
+<h2>目元から、肌まで</h2>
+</div>
+<div class="care-list">
+<div class="care-item">
+<span class="num">一</span>
+<h3>まつ毛エクステ・まつ毛パーマ</h3>
+<p>目の形とまつ毛の状態に合わせてデザインします。オーナーは松風のジュニアインストラクター。最高級の資材を使い、付け替える日まで美しく保てる仕上がりを目指します。</p>
+</div>
+<div class="care-item">
+<span class="num">二</span>
+<h3>まゆ毛デザイン</h3>
+<p>顔立ちに合わせた眉の形をご提案します。毎朝のメイクが短くなる、目元の土台づくりです。</p>
+</div>
+<div class="care-item">
+<span class="num">三</span>
+<h3>脱毛</h3>
+<p>自己処理の負担を減らす脱毛メニュー。世代を問わず通っていただいています。気になる部分はLINEで気軽にご相談ください。</p>
+</div>
+<div class="care-item">
+<span class="num">四</span>
+<h3>シミケア</h3>
+<p>目元と一緒に、肌のお悩みも。シミケア専門店として、肌の状態を見ながらご案内します。</p>
+</div>
+</div>
+<figure class="care-photo"><img src="fotos/lic-facial.jpg" alt="フェイシャルケアを受けている女性（イメージ写真）"></figure>
+<figure class="care-photo"><img src="fotos/lic-removal.jpg" alt="施術を受けるお客様の様子（イメージ写真）"></figure>
+</section>
+
+<!-- OWNER -->
+<section class="owner">
+<div class="owner-inner">
+<div class="sec-head">
+<h2>オーナーについて</h2>
+</div>
+<p class="owner-quote">「このお客様の1か月がストレスフリーで、且つ、付け替える日まで美しく」</p>
+<p>子育てをきっかけに自宅サロンを開業し、お客様からのご紹介で少しずつ広がってきたサロンです。毎回、過去一番の仕上がりを心がけて施術しています。</p>
+<p class="name">増田 有梨（オーナー / アイリスト、松風ジュニアインストラクター）</p>
+</div>
+</section>
+
+<!-- INFO -->
+<section>
+<div class="sec-head">
+<h2>サロン情報</h2>
+</div>
+<dl class="info-list">
+<div class="info-row"><dt>住所</dt><dd>静岡県袋井市豊沢512-18</dd></div>
+<div class="info-row"><dt>営業時間</dt><dd>月・火・木・金 7:00〜19:00 / 水 7:00〜13:30 / 日 7:00〜18:30</dd></div>
+<div class="info-row"><dt>定休日</dt><dd>土曜日、不定休あり</dd></div>
+<div class="info-row"><dt>予約</dt><dd>完全予約制（公式LINEにて受付）</dd></div>
+<div class="info-row"><dt>駐車場</dt><dd>あり</dd></div>
+<div class="info-row"><dt>LINE</dt><dd><a href="https://lin.ee/5Xcz7qp">Luminous 公式LINE</a></dd></div>
+<div class="info-row"><dt>電話</dt><dd><a href="tel:07090375151">070-9037-5151</a></dd></div>
+<div class="info-row"><dt>Facebook</dt><dd><a href="https://facebook.com/209724309910772">LuminousのFacebook</a></dd></div>
+</dl>
+</section>
+
+<!-- FECHAMENTO -->
+<div class="closing">
+<div class="closing-photo">
+<img src="fotos/lic-tea.jpg" alt="富士山と茶畑の風景（イメージ写真）">
+</div>
+<div class="closing-body">
+<h2>山と茶畑に囲まれた、静かな目元のサロン。</h2>
+<p>朝7時から開いています。出かける前の時間にも、どうぞ。</p>
+<div class="closing-cta">
+<a class="btn btn-line" href="https://lin.ee/5Xcz7qp">公式LINEで予約・相談する</a>
+<a class="btn btn-tel-dark" href="tel:07090375151">電話で問い合わせる <small>070-9037-5151</small></a>
+</div>
+</div>
+</div>
+
+<footer>
+<div class="credit">
+写真はすべてイメージ写真（Pixabay）です。実際に使うときは、サロンの写真に差し替えます。<br>
+このページはSatoTechが作成したサンプルページです。
+</div>
+</footer>
+
+</body>
+</html>
